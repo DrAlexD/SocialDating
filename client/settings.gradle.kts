@@ -23,7 +23,7 @@ dependencyResolutionManagement {
 
 plugins {
     id("org.jetbrains.kotlinx.kover.aggregation") version "0.9.11"
-    id("io.github.ben-manes.versions.settings") version "0.66.0"
+    id("io.github.ben-manes.versions.settings") version "0.67.0"
 }
 
 kover {
